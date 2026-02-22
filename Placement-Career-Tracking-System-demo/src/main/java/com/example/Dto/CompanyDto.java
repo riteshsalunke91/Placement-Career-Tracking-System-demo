@@ -1,7 +1,5 @@
 package com.example.Dto;
 
-
-
 public class CompanyDto {
 
     private Long id;
