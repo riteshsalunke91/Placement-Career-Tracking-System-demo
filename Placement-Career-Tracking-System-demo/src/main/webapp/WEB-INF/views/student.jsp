@@ -1,41 +1,49 @@
-<%@ page contentType="text/html;charset=UTF-8" %>
 <%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c" %>
-
 <html>
 <head>
     <title>Students</title>
-    <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
 
-<h2>Student List</h2>
+<h2>Add Student</h2>
 
 <form action="/students/save" method="post">
-    Name: <input type="text" name="name" required>
-    Email: <input type="email" name="email" required>
-    Department: <input type="text" name="department" required>
-    <button type="submit">Add Student</button>
+    Name: <input type="text" name="name"/><br><br>
+    Email: <input type="text" name="email"/><br><br>
+    Skill: <input type="text" name="skill"/><br><br>
+    Branch: <input type="text" name="branch"/><br><br>
+    <button type="submit">Save</button>
 </form>
 
-<table>
+<hr>
+
+<h2>All Students</h2>
+
+<table border="1">
     <tr>
         <th>ID</th>
         <th>Name</th>
         <th>Email</th>
-        <th>Department</th>
+        <th>Skill</th>
+        <th>Branch</th>
+        <th>Action</th>
     </tr>
 
-    <c:forEach var="student" items="${students}">
+    <c:forEach var="s" items="${students}">
         <tr>
-            <td>${student.id}</td>
-            <td>${student.name}</td>
-            <td>${student.email}</td>
-            <td>${student.department}</td>
+            <td>${s.id}</td>
+            <td>${s.name}</td>
+            <td>${s.email}</td>
+            <td>${s.skill}</td>
+            <td>${s.branch}</td>
+            <td>
+                <a href="/students/delete/${s.id}">Delete</a> |
+                <a href="/applications/student/${s.id}">View Applications</a>
+            </td>
         </tr>
     </c:forEach>
-</table>
 
-<a href="/">⬅ Back to Home</a>
+</table>
 
 </body>
 </html>

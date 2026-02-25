@@ -1,22 +1,17 @@
 <%@ page contentType="text/html;charset=UTF-8" %>
-<!DOCTYPE html>
 <html>
 <head>
-    <title>Placement & Career Tracking</title>
-    <link rel="stylesheet" href="/css/style.css">
+    <title>Placement Portal</title>
 </head>
 <body>
 
-<div class="container">
-    <h1>🎓 Placement & Career Tracking System</h1>
+<h2>🎓 Placement Management System</h2>
 
-    <div class="menu">
-        <a href="/students">Manage Students</a>
-        <a href="/companies">Manage Companies</a>
-        <a href="/jobs">Manage Jobs</a>
-        <a href="/applications">View Applications</a>
-    </div>
-</div>
+<hr>
+
+<a href="/students">Manage Students</a><br><br>
+<a href="/companies">Manage Companies</a><br><br>
+<a href="/jobs">Manage Jobs</a><br><br>
 
 </body>
 </html>
